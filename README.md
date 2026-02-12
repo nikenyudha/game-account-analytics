@@ -28,11 +28,10 @@ This allowed for a 40% reduction in daily manual labor by "parking" low-value ac
  This visualization identified which accounts were "true specialists" (High Efficiency) versus "generalists" (High Risk/Low Performance).
 
 ## 📊 Key Visualizations
-Gap Analysis: Visualizing the power difference between "Original Trio" and "New Generation" (Sylus/Caleb).
-Account Distribution: Mapping account names to their respective Tier based on total investment.
-Specialization Heatmap: A matrix showing the elemental and character coverage across the entire 7-account ecosystem.
+- Gap Analysis: Visualizing the power difference between "Original Trio" and "New Generation" (Sylus/Caleb).
+- Account Distribution: Mapping account names to their respective Tier based on total investment.
+- Specialization Heatmap: A matrix showing the elemental and character coverage across the entire 7-account ecosystem.
 
 ## 💡 Results & Business Logic
-Optimized Gacha Strategy: Implemented a Pity Tracker (Rate-On/Off) in Python to decide exactly which account should "pull" for specific banners.
-Burnout Mitigation: Automated the identification of "Ghost" accounts, providing a logical excuse to ignore low-progress accounts.
-Combat Readiness: Increased the probability of clearing high-level "Senior Hunter Contests" by focusing investment on the Dominant LI per account.
+- Burnout Mitigation: Automated the identification of "Ghost" accounts, providing a logical excuse to ignore low-progress accounts.
+- Combat Readiness: Increased the probability of clearing high-level "Senior Hunter Contests" by focusing investment on the Dominant LI per account.
